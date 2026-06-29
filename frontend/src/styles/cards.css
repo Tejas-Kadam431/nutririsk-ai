@@ -1,0 +1,39 @@
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.nutrition-item {
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border-left: 4px solid #ddd;
+}
+
+.nutrition-item.high {
+  background: #ffe5e5;
+  border-left-color: #ff4d4f;
+}
+
+.nutrition-item.low {
+  background: #fff3cd;
+  border-left-color: #faad14;
+}
+
+.nutrition-item.normal {
+  background: #e6ffe6;
+  border-left-color: #52c41a;
+}

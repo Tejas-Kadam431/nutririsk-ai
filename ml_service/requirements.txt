@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+certifi
+pandas
+joblib
+scikit-learn
+xgboost
+pydantic
+numpy
+easyocr
